@@ -1,0 +1,75 @@
+@reference "tailwindcss";
+
+.top-header {
+  @apply justify-between;
+}
+
+.contact-details,
+.social-media {
+  @apply flex;
+}
+
+.contact-details ul {
+  @apply flex gap-5 list-none p-0 m-0;
+}
+
+.contact-details li {
+  @apply flex pr-5 relative items-center;
+}
+
+.contact-details li:not(:last-child)::after {
+  content: "";
+  @apply absolute right-0 top-[50%] w-[1px] h-[73%] bg-white;
+  transform: translateY(-50%);
+}
+
+.contact-details ul li svg {
+  @apply relative pr-0.5 w-full;
+}
+
+.contact-details ul li .icon-phone svg {
+  @apply top-[1px];
+}
+
+.contact-details ul li .icon-email svg {
+  @apply top-1;
+}
+
+.contact-details ul li:last-child {
+  @apply border-r-0 pr-0;
+}
+
+.social-media ul {
+  @apply flex gap-4;
+}
+
+@media (max-width: 767px) {
+  .social-media {
+    @apply hidden;
+  }
+
+  .top-header {
+    @apply flex justify-center;
+  }
+
+  .contact-details,
+  .social-media {
+    @apply flex-col items-start gap-2.5;
+  }
+
+  .contact-details ul {
+    @apply gap-2.5;
+  }
+
+  .contact-details li {
+    @apply pr-2.5;
+  }
+
+  .contact-details ul li svg {
+    @apply w-6;
+  }
+
+  .contact-details ul li .icon-email svg {
+    @apply top-0.5;
+  }
+}

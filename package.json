@@ -1,0 +1,13 @@
+{
+  "name": "ayngaran-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:website": "pnpm --filter maid-website dev",
+    "dev:admin": "pnpm --filter maid-admin dev"
+  }
+}

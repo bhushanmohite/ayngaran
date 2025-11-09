@@ -1,0 +1,30 @@
+@reference "tailwindcss";
+
+.main-header {
+  @apply flex py-4 justify-between items-center;
+}
+
+.logo img {
+  @apply h-12 w-auto;
+}
+
+.nav-links {
+  @apply flex;
+}
+
+.nav-links ul {
+  @apply flex;
+}
+
+.nav-links a {
+  @apply text-[var(--color-brand-blue)] text-lg font-medium;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+  @apply text-[var(--color-brand-red)];
+}
+
+.nav-link.active {
+  @apply text-[var(--color-brand-red)];
+}

@@ -1,0 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-roboto: Roboto, sans-serif;
+
+  --color-brand-red: #be0b32;
+  --color-brand-blue: #002768;
+  --color-light-blue: #eff4fa;
+}
+
+body {
+  font-family: var(--font-roboto);
+  color: #556171;
+}
+
+.container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.top-header {
+  display: flex;
+}
